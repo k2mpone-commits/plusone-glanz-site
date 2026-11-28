@@ -1,224 +1,374 @@
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-    :root {
-      --black: #070707;
-      --panel: #111111;
-      --white: #f5f5f5;
-      --muted: #b7b7b7;
-      --orange: #ff4d00;
-      --line: rgba(255, 255, 255, 0.16);
-    }
+:root {
+  --black: #070707;
+  --panel: #111111;
+  --white: #f5f5f5;
+  --muted: #b7b7b7;
+  --orange: #ff4d00;
+  --line: rgba(255, 255, 255, 0.16);
+}
 
-    body {
-      background: var(--black);
-      color: var(--white);
-      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
-    }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+}
 
-    /* ===== HERO（元の案のまま） ===== */
-    .hero {
-      position: relative;
-      min-height: 100svh;
-      display: flex;
-      align-items: flex-end;
-      overflow: hidden;
-      background: var(--black);
-    }
-    .hero-photo { position: absolute; inset: 0; }
-    .hero-photo img {
-      width: 100%; height: 100%;
-      object-fit: cover; object-position: center 20%;
-      display: block;
-    }
-    .hero-photo::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(7,7,7,0.15) 0%, rgba(7,7,7,0.82) 48%, #070707 100%);
-    }
-    .photo-label {
-      position: absolute; z-index: 1; top: 16px; left: 16px;
-      padding: 6px 10px; background: var(--orange); color: var(--black);
-      font-size: 12px; font-weight: 900; letter-spacing: 0.08em;
-    }
-    .hero-body {
-      position: relative; z-index: 1;
-      display: flex; flex-direction: column; gap: 12px;
-      width: 100%; padding: 24px 20px 28px;
-    }
-    .eyebrow {
-      color: var(--orange);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: clamp(22px, 5vw, 34px);
-      letter-spacing: 0.14em; line-height: 1;
-    }
-    h1 {
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: clamp(76px, 18vw, 148px);
-      font-weight: 400; letter-spacing: 0.02em; line-height: 0.82;
-    }
-    .tagline {
-      max-width: 16em;
-      font-size: clamp(18px, 4.6vw, 28px);
-      font-weight: 900; line-height: 1.45;
-    }
-    .facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
-    .facts li {
-      padding: 8px 12px; border: 1px solid var(--line);
-      color: var(--muted); font-size: 13px; font-weight: 700;
-    }
-    .programs { display: grid; gap: 10px; }
-    .program {
-      padding: 14px 16px;
-      border-left: 4px solid var(--orange);
-      background: #111;
-    }
-    .program > span {
-      display: block; margin-bottom: 4px;
-      color: var(--orange);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 14px; letter-spacing: 0.12em;
-    }
-    .program strong { font-size: clamp(16px, 4vw, 22px); font-weight: 900; }
-    .program strong span {
-      display: block; margin-top: 4px;
-      color: var(--muted); font-size: 13px; font-weight: 700;
-    }
-    .cta {
-      align-self: flex-start;
-      padding: 14px 18px;
-      background: var(--orange); color: var(--black);
-      font-size: 16px; font-weight: 900; letter-spacing: 0.04em;
-      text-decoration: none;
-    }
+/* ===== HERO（元の案のまま） ===== */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--black);
+}
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center 20%;
+  display: block;
+}
+.hero-photo::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(7,7,7,0.15) 0%, rgba(7,7,7,0.82) 48%, #070707 100%);
+}
+.photo-label {
+  position: absolute; z-index: 1; top: 16px; left: 16px;
+  padding: 6px 10px; background: var(--orange); color: var(--black);
+  font-size: 12px; font-weight: 900; letter-spacing: 0.08em;
+}
+.hero-body {
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; gap: 12px;
+  width: 100%; padding: 24px 20px 28px;
+}
+.eyebrow {
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: clamp(22px, 5vw, 34px);
+  letter-spacing: 0.14em; line-height: 1;
+}
+h1 {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: clamp(76px, 18vw, 148px);
+  font-weight: 400; letter-spacing: 0.02em; line-height: 0.82;
+}
+.tagline {
+  max-width: 16em;
+  font-size: clamp(18px, 4.6vw, 28px);
+  font-weight: 900; line-height: 1.45;
+}
+.facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+.facts li {
+  padding: 8px 12px; border: 1px solid var(--line);
+  color: var(--muted); font-size: 13px; font-weight: 700;
+}
+.programs { display: grid; gap: 10px; }
+.program {
+  padding: 14px 16px;
+  border-left: 4px solid var(--orange);
+  background: #111;
+}
+.program > span {
+  display: block; margin-bottom: 4px;
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 14px; letter-spacing: 0.12em;
+}
+.program strong { font-size: clamp(16px, 4vw, 22px); font-weight: 900; }
+.program strong span {
+  display: block; margin-top: 4px;
+  color: var(--muted); font-size: 13px; font-weight: 700;
+}
+.cta {
+  align-self: flex-start;
+  padding: 14px 18px;
+  background: var(--orange); color: var(--black);
+  font-size: 16px; font-weight: 900; letter-spacing: 0.04em;
+  text-decoration: none;
+}
 
-    /* ===== 共通セクション ===== */
-    .section {
-      padding: 72px 20px;
-      border-top: 1px solid var(--line);
-    }
-    .section-inner { max-width: 1080px; margin: 0 auto; }
-    .section-eyebrow {
-      color: var(--orange);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 18px; letter-spacing: 0.16em;
-      margin-bottom: 14px;
-    }
-    h2 {
-      font-size: clamp(28px, 6vw, 44px);
-      font-weight: 900; line-height: 1.35;
-      margin-bottom: 20px;
-    }
-    .lead {
-      color: var(--muted);
-      font-size: clamp(15px, 3.8vw, 18px);
-      font-weight: 500; line-height: 1.9;
-      max-width: 42em;
-    }
-    .lead strong { color: var(--white); font-weight: 900; }
+/* ===== 共通セクション ===== */
+.section {
+  padding: 72px 20px;
+  border-top: 1px solid var(--line);
+}
+.section-inner { max-width: 1080px; margin: 0 auto; }
+.section-eyebrow {
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 18px; letter-spacing: 0.16em;
+  margin-bottom: 14px;
+}
+h2 {
+  font-size: clamp(28px, 6vw, 44px);
+  font-weight: 900; line-height: 1.35;
+  margin-bottom: 20px;
+}
+.lead {
+  color: var(--muted);
+  font-size: clamp(15px, 3.8vw, 18px);
+  font-weight: 500; line-height: 1.9;
+  max-width: 42em;
+}
+.lead strong { color: var(--white); font-weight: 900; }
 
-    /* スキル */
-    .skills { display: grid; gap: 10px; margin-top: 34px; }
-    .skill {
-      padding: 20px;
-      background: var(--panel);
-      border-top: 4px solid var(--orange);
-    }
-    .skill .num {
-      color: var(--orange);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 15px; letter-spacing: 0.14em;
-    }
-    .skill h3 { font-size: 22px; font-weight: 900; margin: 6px 0 8px; }
-    .skill p { color: var(--muted); font-size: 14px; line-height: 1.8; font-weight: 500; }
+/* スキル */
+.skills { display: grid; gap: 10px; margin-top: 34px; }
+.skill {
+  padding: 20px;
+  background: var(--panel);
+  border-top: 4px solid var(--orange);
+}
+.skill .num {
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 15px; letter-spacing: 0.14em;
+}
+.skill h3 { font-size: 22px; font-weight: 900; margin: 6px 0 8px; }
+.skill p { color: var(--muted); font-size: 14px; line-height: 1.8; font-weight: 500; }
 
-    /* プログラム詳細 */
-    .program-detail {
-      padding: 22px 20px;
-      background: var(--panel);
-      border-left: 4px solid var(--orange);
-      margin-top: 14px;
-    }
-    .program-logo { width: 72px; height: 72px; object-fit: contain; display: block; margin-bottom: 12px; }
-    .program-detail h3 { font-size: clamp(20px, 5vw, 28px); font-weight: 900; margin-bottom: 10px; }
-    .program-detail h3 span {
-      color: var(--orange);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 14px; letter-spacing: 0.12em;
-      display: block; margin-bottom: 4px;
-    }
-    .spec { list-style: none; display: grid; gap: 6px; }
-    .spec li {
-      display: flex; gap: 12px;
-      font-size: 14px; font-weight: 700;
-      padding: 8px 0; border-bottom: 1px solid var(--line);
-    }
-    .spec li b { color: var(--orange); min-width: 4.5em; font-weight: 900; }
-    .spec li span { color: var(--muted); }
+/* ===== Instagram スライド ===== */
 
-    /* 体験の流れ */
-    .steps { display: grid; gap: 10px; margin-top: 30px; }
-    .step {
-      display: flex; gap: 16px; align-items: flex-start;
-      padding: 18px; background: var(--panel);
-    }
-    .step .n {
-      flex: 0 0 auto;
-      width: 44px; height: 44px;
-      display: grid; place-items: center;
-      background: var(--orange); color: var(--black);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 22px;
-    }
-    .step h3 { font-size: 17px; font-weight: 900; margin-bottom: 4px; }
-    .step p { color: var(--muted); font-size: 14px; line-height: 1.7; font-weight: 500; }
+/* =========================
+   INSTAGRAM GROWTH SLIDER
+========================= */
 
-    /* 安心情報 */
-    .safety { list-style: none; display: grid; gap: 10px; margin-top: 26px; }
-    .safety li {
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      font-size: 14px; font-weight: 700; line-height: 1.7;
-    }
-    .safety li b { color: var(--orange); }
+.ig-slider-wrap {
+  width: 100%;
+  margin-top: 32px;
+  overflow: hidden;
+}
 
-    /* FAQ */
-    .faq { margin-top: 26px; display: grid; gap: 10px; }
-    .faq details {
-      background: var(--panel);
-      padding: 16px 18px;
-    }
-    .faq summary { font-weight: 900; font-size: 15px; cursor: pointer; }
-    .faq p { color: var(--muted); font-size: 14px; line-height: 1.8; margin-top: 10px; font-weight: 500; }
+.ig-slider {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
 
-    /* 申込 */
-    .contact { text-align: left; }
-    .contact .cta { margin-top: 26px; display: inline-block; font-size: 18px; padding: 18px 26px; }
-    .note { color: var(--muted); font-size: 13px; line-height: 1.8; margin-top: 16px; font-weight: 500; }
+.ig-slider::-webkit-scrollbar {
+  display: none;
+}
 
-    footer {
-      padding: 34px 20px 44px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 13px; font-weight: 700; line-height: 2;
-    }
-    footer .brand {
-      color: var(--white);
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-size: 24px; letter-spacing: 0.1em;
-    }
-    footer a { color: var(--orange); text-decoration: none; }
+/* カードの高さ・幅を統一 */
+.ig-slide {
+  position: relative;
+  display: block;
+  flex: 0 0 calc((100% - 32px) / 3);
+  min-width: 0;
+  height: 420px;
+  overflow: hidden;
+  scroll-snap-align: start;
 
-    @media (min-width: 860px) {
-      .hero { align-items: center; }
-      .hero-photo img { object-position: right center; }
-      .hero-photo::after {
-        background: linear-gradient(90deg, #070707 0%, rgba(7,7,7,0.94) 40%, rgba(7,7,7,0.35) 68%, rgba(7,7,7,0.12) 100%);
-      }
-      .hero-body { gap: 20px; width: min(680px, 54%); padding: 64px 56px; }
-      .facts li { font-size: 14px; }
-      .programs { grid-template-columns: 1fr 1fr; }
-      .section { padding: 96px 56px; }
-      .skills { grid-template-columns: repeat(3, 1fr); }
-      .steps { grid-template-columns: repeat(3, 1fr); }
-      .safety { grid-template-columns: repeat(3, 1fr); }
-    }
-  
+  background: var(--panel);
+  border-top: 4px solid var(--orange);
+  border-radius: 4px;
+
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* 画像サイズを完全統一 */
+.ig-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.ig-slide:hover img {
+  transform: scale(1.05);
+}
+
+/* カード下部の文字 */
+.ig-card-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 60px 18px 20px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(0, 0, 0, 0.9)
+  );
+}
+
+.ig-card-info > span:first-child {
+  display: block;
+  color: var(--orange);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.ig-card-info p {
+  margin: 10px 0;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.ig-view {
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* 操作ボタン */
+.ig-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 12px;
+}
+
+.ig-btn {
+  padding: 12px 20px;
+  background: var(--panel);
+  color: var(--white);
+  border: 1px solid var(--line);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ig-btn:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+.ig-hint {
+  color: var(--muted);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+}
+
+/* Instagramリンク */
+.instagram-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* タブレット */
+@media (max-width: 859px) {
+  .ig-slide {
+    flex: 0 0 calc((100% - 16px) / 2);
+    height: 400px;
+  }
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  .ig-slide {
+    flex: 0 0 85%;
+    height: 420px;
+  }
+
+  .ig-card-info p {
+    font-size: 18px;
+  }
+
+  .ig-btn {
+    padding: 10px 14px;
+  }
+
+  .ig-hint {
+    font-size: 11px;
+  }
+}
+
+/* 体験の流れ */
+.steps { display: grid; gap: 10px; margin-top: 30px; }
+.step {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 18px; background: var(--panel);
+}
+.step .n {
+  flex: 0 0 auto;
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  background: var(--orange); color: var(--black);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 22px;
+}
+.step h3 { font-size: 17px; font-weight: 900; margin-bottom: 4px; }
+.step p { color: var(--muted); font-size: 14px; line-height: 1.7; font-weight: 500; }
+
+/* 安心情報 */
+.safety { list-style: none; display: grid; gap: 10px; margin-top: 26px; }
+.safety li {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  font-size: 14px; font-weight: 700; line-height: 1.7;
+}
+.safety li b { color: var(--orange); }
+
+/* FAQ */
+.faq { margin-top: 26px; display: grid; gap: 10px; }
+.faq details {
+  background: var(--panel);
+  padding: 16px 18px;
+}
+.faq summary { font-weight: 900; font-size: 15px; cursor: pointer; }
+.faq p { color: var(--muted); font-size: 14px; line-height: 1.8; margin-top: 10px; font-weight: 500; }
+
+/* 申込 */
+.contact { text-align: left; }
+.contact .cta { margin-top: 26px; display: inline-block; font-size: 18px; padding: 18px 26px; }
+.note { color: var(--muted); font-size: 13px; line-height: 1.8; margin-top: 16px; font-weight: 500; }
+
+footer {
+  padding: 34px 20px 44px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px; font-weight: 700; line-height: 2;
+}
+footer .brand {
+  color: var(--white);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 24px; letter-spacing: 0.1em;
+}
+footer a { color: var(--orange); text-decoration: none; }
+
+@media (min-width: 860px) {
+  .hero { align-items: center; }
+  .hero-photo img { object-position: right center; }
+  .hero-photo::after {
+    background: linear-gradient(90deg, #070707 0%, rgba(7,7,7,0.94) 40%, rgba(7,7,7,0.35) 68%, rgba(7,7,7,0.12) 100%);
+  }
+  .hero-body { gap: 20px; width: min(680px, 54%); padding: 64px 56px; }
+  .facts li { font-size: 14px; }
+  .programs { grid-template-columns: 1fr 1fr; }
+  .section { padding: 96px 56px; }
+  .skills { grid-template-columns: repeat(3, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .safety { grid-template-columns: repeat(3, 1fr); }
+}
+
+
+/* プログラムロゴ（2026-11-28 追加） */
+.program-logo {
+  display: block;
+  width: min(200px, 60%);
+  height: auto;
+  margin: 6px 0 14px;
+}
