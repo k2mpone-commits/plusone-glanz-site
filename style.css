@@ -372,3 +372,24 @@ footer a { color: var(--orange); text-decoration: none; }
   height: auto;
   margin: 6px 0 14px;
 }
+
+
+/* スポンサープラン（2026-11-29 追加） */
+.plans { display: grid; gap: 10px; margin-top: 26px; }
+.plan {
+  padding: 14px 16px;
+  border-left: 4px solid var(--orange);
+  background: #111;
+}
+.plan > span {
+  display: block; margin-bottom: 4px;
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 14px; letter-spacing: 0.12em;
+}
+.plan strong { font-size: clamp(16px, 4vw, 20px); font-weight: 900; }
+.plan p { color: var(--muted); font-size: 13.5px; line-height: 1.8; margin-top: 6px; }
+.sponsor-cta { display: inline-block; margin-top: 22px; }
+@media (min-width: 900px) {
+  .plans { grid-template-columns: repeat(3, 1fr); }
+}
