@@ -90,6 +90,7 @@ h1 {
   text-decoration: none;
 }
 .section-inner > .cta { display: inline-block; margin-top: 22px; }
+.section-inner > .cta + .cta { margin-left: 12px; }
 
 /* ===== 共通セクション ===== */
 .section {
