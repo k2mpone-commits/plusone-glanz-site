@@ -89,6 +89,7 @@ h1 {
   font-size: 16px; font-weight: 900; letter-spacing: 0.04em;
   text-decoration: none;
 }
+.section-inner > .cta { display: inline-block; margin-top: 22px; }
 
 /* ===== 共通セクション ===== */
 .section {
