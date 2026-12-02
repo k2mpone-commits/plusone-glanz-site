@@ -451,3 +451,15 @@ footer a { color: var(--orange); text-decoration: none; }
   font-size: 13px; font-weight: 900; letter-spacing: 0.04em;
   padding: 9px 16px; border-radius: 999px;
 }
+
+/* 選手タブ（GLANZ会員ページ・2026-12-02 追加） */
+.player-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.player-tab {
+  padding: 8px 16px; border: 1px solid var(--orange); border-radius: 999px;
+  background: transparent; color: var(--white);
+  font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.player-tab.active { background: var(--orange); color: var(--black); }
+.player-panel { display: none; }
+.player-panel.active { display: block; }
+.player-panel .videos { margin-top: 16px; }
