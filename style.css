@@ -484,3 +484,24 @@ footer a { color: var(--orange); text-decoration: none; }
 @media (min-width: 860px) {
   .fees { grid-template-columns: 1fr 1fr; }
 }
+
+/* ===== 練習日カレンダー ===== */
+.cal-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 24px; }
+@media (max-width: 720px) { .cal-wrap { grid-template-columns: 1fr; } }
+.cal-title { font-size: 20px; font-weight: 900; margin-bottom: 10px; }
+.cal-table { width: 100%; border-collapse: collapse; background: var(--panel); }
+.cal-table th, .cal-table td { border: 1px solid var(--line); text-align: center; padding: 7px 2px; font-size: 14px; }
+.cal-table th { color: var(--muted); font-size: 12px; }
+.cal-table th.cal-sun { color: #ff7a59; }
+.cal-table th.cal-sat { color: #7ab8ff; }
+.cal-day { height: 52px; vertical-align: top; }
+.cal-num { display: block; font-weight: 700; }
+.cal-practice .cal-num { color: var(--white); }
+.cal-dot { color: var(--orange); font-size: 11px; line-height: 1; }
+.cal-dot-inline { color: var(--orange); }
+.cal-event { background: rgba(255, 77, 0, 0.18); }
+.cal-off { color: var(--muted); }
+.cal-tag { display: block; font-size: 10px; color: var(--orange); font-weight: 700; margin-top: 2px; }
+.cal-off .cal-tag { color: var(--muted); }
+.cal-today { outline: 2px solid var(--orange); outline-offset: -2px; }
+.cal-empty { background: rgba(255,255,255,0.03); }
